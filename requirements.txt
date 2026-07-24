@@ -1,0 +1,12 @@
+fastapi==0.127.0
+uvicorn==0.40.0
+pydantic==2.12.5
+SQLAlchemy==2.0.44
+psycopg2-binary==2.9.11
+pandas==2.3.3
+numpy==2.3.5
+RapidFuzz==3.14.3
+serpapi==0.1.5
+python-dotenv==1.2.1
+python-multipart==0.0.21
+requests==2.32.5
